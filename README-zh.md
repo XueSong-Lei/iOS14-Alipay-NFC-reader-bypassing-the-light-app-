@@ -47,3 +47,7 @@
 
 
 可参考苹果的 [Core NFC 读卡示例](https://developer.apple.com/documentation/corenfc/building-an-nfc-tag-reader-app)、[NFC 能力说明](https://developer.apple.com/documentation/bundleresources/entitlements/com.apple.developer.nfc.readersession.formats)、[通用链接限制](https://developer.apple.com/documentation/uikit/uiapplication/openexternalurloptionskey/universallinksonly)和[关联域名说明](https://developer.apple.com/documentation/xcode/supporting-associated-domains)。部分贴纸格式依据[公开样例](https://xiaohei.moe/post/2024/11/25/alipay-nfc-tag/)，实际终端可能不同。
+
+
+
+--所有代码，图片，文档由GPT6.3制作，希望能够帮到你
