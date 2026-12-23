@@ -1,0 +1,362 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {
+};
+objectVersion = 54;
+objects = {
+BEA000000000000000000001 = {
+isa = "PBXFileReference";
+lastKnownFileType = "sourcecode.c.objc";
+path = "main.m";
+sourceTree = "<group>";
+};
+BEA000000000000000000002 = {
+isa = "PBXFileReference";
+lastKnownFileType = "sourcecode.c.c";
+path = "TLRecord.c";
+sourceTree = "<group>";
+};
+BEA000000000000000000003 = {
+isa = "PBXFileReference";
+lastKnownFileType = "sourcecode.c.h";
+path = "TLRecord.h";
+sourceTree = "<group>";
+};
+BEA000000000000000000004 = {
+isa = "PBXFileReference";
+lastKnownFileType = "text.plist.xml";
+path = "Info.plist";
+sourceTree = "<group>";
+};
+BEA000000000000000000005 = {
+isa = "PBXFileReference";
+lastKnownFileType = "text.plist.entitlements";
+path = "TapLink.entitlements";
+sourceTree = "<group>";
+};
+BEA000000000000000000006 = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Icon20@2x.png";
+sourceTree = "<group>";
+};
+BEA000000000000000000007 = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Icon20@3x.png";
+sourceTree = "<group>";
+};
+BEA000000000000000000008 = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Icon29@2x.png";
+sourceTree = "<group>";
+};
+BEA000000000000000000009 = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Icon29@3x.png";
+sourceTree = "<group>";
+};
+BEA00000000000000000000A = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Icon40@2x.png";
+sourceTree = "<group>";
+};
+BEA00000000000000000000B = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Icon40@3x.png";
+sourceTree = "<group>";
+};
+BEA00000000000000000000C = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Icon60@2x.png";
+sourceTree = "<group>";
+};
+BEA00000000000000000000D = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Icon60@3x.png";
+sourceTree = "<group>";
+};
+BEA00000000000000000000E = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Touch@2x.png";
+sourceTree = "<group>";
+};
+BEA00000000000000000000F = {
+isa = "PBXFileReference";
+lastKnownFileType = "image.png";
+path = "Touch@3x.png";
+sourceTree = "<group>";
+};
+BEA000000000000000000010 = {
+isa = "PBXFileReference";
+lastKnownFileType = "wrapper.framework";
+path = "System/Library/Frameworks/Foundation.framework";
+sourceTree = "SDKROOT";
+name = "Foundation.framework";
+};
+BEA000000000000000000011 = {
+isa = "PBXFileReference";
+lastKnownFileType = "wrapper.framework";
+path = "System/Library/Frameworks/UIKit.framework";
+sourceTree = "SDKROOT";
+name = "UIKit.framework";
+};
+BEA000000000000000000012 = {
+isa = "PBXFileReference";
+lastKnownFileType = "wrapper.framework";
+path = "System/Library/Frameworks/CoreNFC.framework";
+sourceTree = "SDKROOT";
+name = "CoreNFC.framework";
+};
+BEA000000000000000000013 = {
+isa = "PBXFileReference";
+lastKnownFileType = "wrapper.framework";
+path = "System/Library/Frameworks/QuartzCore.framework";
+sourceTree = "SDKROOT";
+name = "QuartzCore.framework";
+};
+BEA000000000000000000014 = {
+isa = "PBXFileReference";
+explicitFileType = "wrapper.application";
+includeInIndex = 0;
+path = "TapLink.app";
+sourceTree = "BUILT_PRODUCTS_DIR";
+};
+BEA000000000000000000015 = {
+isa = "PBXGroup";
+children = ("BEA000000000000000000001","BEA000000000000000000002","BEA000000000000000000003","BEA000000000000000000004","BEA000000000000000000005","BEA000000000000000000006","BEA000000000000000000007","BEA000000000000000000008","BEA000000000000000000009","BEA00000000000000000000A","BEA00000000000000000000B","BEA00000000000000000000C","BEA00000000000000000000D","BEA00000000000000000000E","BEA00000000000000000000F",);
+path = "TapLink";
+sourceTree = "<group>";
+};
+BEA000000000000000000016 = {
+isa = "PBXGroup";
+children = ("BEA000000000000000000010","BEA000000000000000000011","BEA000000000000000000012","BEA000000000000000000013",);
+name = "Frameworks";
+sourceTree = "<group>";
+};
+BEA000000000000000000017 = {
+isa = "PBXGroup";
+children = ("BEA000000000000000000014",);
+name = "Products";
+sourceTree = "<group>";
+};
+BEA000000000000000000018 = {
+isa = "PBXGroup";
+children = ("BEA000000000000000000015","BEA000000000000000000016","BEA000000000000000000017",);
+sourceTree = "<group>";
+};
+BEA000000000000000000019 = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000001";
+};
+BEA00000000000000000001A = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000002";
+};
+BEA00000000000000000001B = {
+isa = "PBXSourcesBuildPhase";
+buildActionMask = 2147483647;
+files = ("BEA000000000000000000019","BEA00000000000000000001A",);
+runOnlyForDeploymentPostprocessing = 0;
+};
+BEA00000000000000000001C = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000010";
+};
+BEA00000000000000000001D = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000011";
+};
+BEA00000000000000000001E = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000012";
+};
+BEA00000000000000000001F = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000013";
+};
+BEA000000000000000000020 = {
+isa = "PBXFrameworksBuildPhase";
+buildActionMask = 2147483647;
+files = ("BEA00000000000000000001C","BEA00000000000000000001D","BEA00000000000000000001E","BEA00000000000000000001F",);
+runOnlyForDeploymentPostprocessing = 0;
+};
+BEA000000000000000000021 = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000006";
+};
+BEA000000000000000000022 = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000007";
+};
+BEA000000000000000000023 = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000008";
+};
+BEA000000000000000000024 = {
+isa = "PBXBuildFile";
+fileRef = "BEA000000000000000000009";
+};
+BEA000000000000000000025 = {
+isa = "PBXBuildFile";
+fileRef = "BEA00000000000000000000A";
+};
+BEA000000000000000000026 = {
+isa = "PBXBuildFile";
+fileRef = "BEA00000000000000000000B";
+};
+BEA000000000000000000027 = {
+isa = "PBXBuildFile";
+fileRef = "BEA00000000000000000000C";
+};
+BEA000000000000000000028 = {
+isa = "PBXBuildFile";
+fileRef = "BEA00000000000000000000D";
+};
+BEA000000000000000000029 = {
+isa = "PBXBuildFile";
+fileRef = "BEA00000000000000000000E";
+};
+BEA00000000000000000002A = {
+isa = "PBXBuildFile";
+fileRef = "BEA00000000000000000000F";
+};
+BEA00000000000000000002B = {
+isa = "PBXResourcesBuildPhase";
+buildActionMask = 2147483647;
+files = ("BEA000000000000000000021","BEA000000000000000000022","BEA000000000000000000023","BEA000000000000000000024","BEA000000000000000000025","BEA000000000000000000026","BEA000000000000000000027","BEA000000000000000000028","BEA000000000000000000029","BEA00000000000000000002A",);
+runOnlyForDeploymentPostprocessing = 0;
+};
+BEA00000000000000000002C = {
+isa = "XCBuildConfiguration";
+name = "Debug";
+buildSettings = {
+SDKROOT = "iphoneos";
+IPHONEOS_DEPLOYMENT_TARGET = "14.0";
+CLANG_ENABLE_OBJC_ARC = "YES";
+CLANG_ENABLE_MODULES = "YES";
+GCC_C_LANGUAGE_STANDARD = "c11";
+ENABLE_BITCODE = "NO";
+PRODUCT_NAME = "TapLink";
+PRODUCT_BUNDLE_IDENTIFIER = "local.qingchu.taplink";
+CODE_SIGN_STYLE = "Automatic";
+CODE_SIGN_ENTITLEMENTS = "TapLink/TapLink.entitlements";
+INFOPLIST_FILE = "TapLink/Info.plist";
+GENERATE_INFOPLIST_FILE = "NO";
+TARGETED_DEVICE_FAMILY = "1";
+SUPPORTS_MACCATALYST = "NO";
+SUPPORTED_PLATFORMS = "iphoneos";
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/Frameworks",);
+};
+};
+BEA00000000000000000002D = {
+isa = "XCBuildConfiguration";
+name = "Release";
+buildSettings = {
+SDKROOT = "iphoneos";
+IPHONEOS_DEPLOYMENT_TARGET = "14.0";
+CLANG_ENABLE_OBJC_ARC = "YES";
+CLANG_ENABLE_MODULES = "YES";
+GCC_C_LANGUAGE_STANDARD = "c11";
+ENABLE_BITCODE = "NO";
+PRODUCT_NAME = "TapLink";
+PRODUCT_BUNDLE_IDENTIFIER = "local.qingchu.taplink";
+CODE_SIGN_STYLE = "Automatic";
+CODE_SIGN_ENTITLEMENTS = "TapLink/TapLink.entitlements";
+INFOPLIST_FILE = "TapLink/Info.plist";
+GENERATE_INFOPLIST_FILE = "NO";
+TARGETED_DEVICE_FAMILY = "1";
+SUPPORTS_MACCATALYST = "NO";
+SUPPORTED_PLATFORMS = "iphoneos";
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)","@executable_path/Frameworks",);
+};
+};
+BEA00000000000000000002E = {
+isa = "XCConfigurationList";
+buildConfigurations = ("BEA00000000000000000002C","BEA00000000000000000002D",);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = "Release";
+};
+BEA00000000000000000002F = {
+isa = "PBXNativeTarget";
+buildConfigurationList = "BEA00000000000000000002E";
+buildPhases = ("BEA00000000000000000001B","BEA000000000000000000020","BEA00000000000000000002B",);
+buildRules = ();
+dependencies = ();
+name = "TapLink";
+productName = "TapLink";
+productReference = "BEA000000000000000000014";
+productType = "com.apple.product-type.application";
+};
+BEA000000000000000000030 = {
+isa = "XCBuildConfiguration";
+name = "Debug";
+buildSettings = {
+SDKROOT = "iphoneos";
+IPHONEOS_DEPLOYMENT_TARGET = "14.0";
+CLANG_ENABLE_OBJC_ARC = "YES";
+CLANG_ENABLE_MODULES = "YES";
+GCC_C_LANGUAGE_STANDARD = "c11";
+ENABLE_BITCODE = "NO";
+GCC_OPTIMIZATION_LEVEL = "0";
+DEBUG_INFORMATION_FORMAT = "dwarf";
+};
+};
+BEA000000000000000000031 = {
+isa = "XCBuildConfiguration";
+name = "Release";
+buildSettings = {
+SDKROOT = "iphoneos";
+IPHONEOS_DEPLOYMENT_TARGET = "14.0";
+CLANG_ENABLE_OBJC_ARC = "YES";
+CLANG_ENABLE_MODULES = "YES";
+GCC_C_LANGUAGE_STANDARD = "c11";
+ENABLE_BITCODE = "NO";
+GCC_OPTIMIZATION_LEVEL = "s";
+DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+};
+};
+BEA000000000000000000032 = {
+isa = "XCConfigurationList";
+buildConfigurations = ("BEA000000000000000000030","BEA000000000000000000031",);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = "Release";
+};
+BEA000000000000000000033 = {
+isa = "PBXProject";
+attributes = {
+LastUpgradeCheck = "1420";
+TargetAttributes = {
+BEA00000000000000000002F = {
+CreatedOnToolsVersion = "14.2";
+ProvisioningStyle = "Automatic";
+SystemCapabilities = {
+com.apple.NearFieldCommunicationTagReading = {
+enabled = 1;
+};
+};
+};
+};
+};
+buildConfigurationList = "BEA000000000000000000032";
+compatibilityVersion = "Xcode 12.0";
+developmentRegion = "zh-Hans";
+hasScannedForEncodings = 0;
+knownRegions = ("zh-Hans","Base",);
+mainGroup = "BEA000000000000000000018";
+productRefGroup = "BEA000000000000000000017";
+projectDirPath = "";
+projectRoot = "";
+targets = ("BEA00000000000000000002F",);
+};
+};
+rootObject = "BEA000000000000000000033";
+}
